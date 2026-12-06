@@ -9,6 +9,7 @@ import TravelWebsite from  "../assets/Images/TravelWebsite.webp";
 import VendorSales from  "../assets/Images/VendorSales.webp";
 import EmployeeDataSet from  "../assets/Images/EmployeeDataSet.webp";
 import EcommerceDataSet from  "../assets/Images/EcommerceDataSet.webp";
+import SwiggyRestaurantAnalytics from  "../assets/Images/SwiggyRestaurantAnalytics.webp";
 
 export const projects: Project[] = [
 
@@ -190,6 +191,61 @@ imageAlt: "Web designer's portfolio displayed on a laptop",
   ],
   year: "2026"
 },
+  
+{
+  id: "swiggy-restaurants-analysis",
+  title: "Swiggy Restaurant Data Analysis",
+  description:
+    "An exploratory data analysis project focused on understanding Swiggy's restaurant ecosystem across different locations in India. The project uses Python-based data cleaning, manipulation, and exploratory data analysis to investigate restaurant distribution, customer ratings, pricing patterns, cuisine preferences, promotional offers, and vegetarian restaurant availability. Using Pandas, NumPy, Matplotlib, and Seaborn, the analysis transforms restaurant data into meaningful visual insights to understand market trends and restaurant characteristics.",
+
+  shortDescription:
+    "Exploratory data analysis of Swiggy restaurants using Python, Pandas, NumPy, Matplotlib, and Seaborn.",
+
+  categories: ["Data Analytics"],
+
+  tags: [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "EDA",
+    "Data Cleaning",
+    "Data Visualization",
+    "Restaurant Analytics"
+  ],
+
+  techStack: [
+    "Python",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn",
+    "Jupyter Notebook"
+  ],
+
+  image: SwiggyRestaurantAnalytics,
+
+  imageAlt:
+    "Swiggy restaurant analytics featuring food delivery, restaurant ratings, pricing, cuisine distribution, and location insights",
+
+  githubUrl:
+    "https://github.com/SuyogPoudel32/Swigi-Restaurants-Analysis",
+
+  demoUrl: null,
+
+  achievements: [
+    "Analyzed a dataset containing 139,321 Swiggy restaurant records",
+    "Performed data cleaning and preprocessing to handle missing values and prepare restaurant information for analysis",
+    "Used Pandas and NumPy for data manipulation, aggregation, and numerical analysis",
+    "Explored restaurant pricing patterns, customer ratings, cuisine distribution, and promotional offers",
+    "Compared pure vegetarian and non-vegetarian restaurant distributions across different locations",
+    "Created visualizations using Matplotlib and Seaborn to communicate restaurant trends and analytical findings"
+  ],
+
+  year: "2026"
+},
+
 
 {
   id: "vendor-sales-analysis",
